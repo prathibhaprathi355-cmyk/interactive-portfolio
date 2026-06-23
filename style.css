@@ -1,0 +1,103 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    background-color: black;
+    color: white;
+}
+
+.container{
+    .navbar{
+        display: flex;
+        border-bottom: 2px solid rgb(234, 229, 229);
+        justify-content: space-around;
+        height: 60px;
+        align-items: center;
+        .logo{
+            #hip{
+                font-family:'Times New Roman', Times, serif ;
+                font-size: 40px;
+                font-weight: 700px;
+                text-transform: uppercase;
+                color: rgb(223, 40, 236);
+            }
+        }
+        .elements{
+            display: flex;
+            gap: 30px;
+            a{
+                text-decoration: none;
+                font-size: 25px;
+            }
+        }
+
+
+    }
+    .main{
+        display: flex;
+        gap: 15px;
+        /* border: 5px solid pink; */
+        justify-content: center;
+        height: 92vh;
+        align-items: center;
+
+        .info{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            /* border: 5px solid red; */
+            width: 40%;
+            
+            h3{
+                font-size: 26px;
+            }
+            h1{
+                font-size: 40px;
+                span{
+                    color: yellow;
+                }
+            }
+            h2{
+                font-size: 30px;
+            }
+            p{
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                
+            }
+            .icons{
+                display: flex;
+                gap: 10px;
+                i{
+                    font-size: 30px;
+                    color: purple;
+                }
+                i:hover{
+                    color:rgb(64, 226, 15)
+                }
+            }
+            .btn{
+                button{
+                    width: 150px;
+                    height: 30px;
+                    background-color: rgb(177, 110, 240);
+                    border: none;
+                    border-radius: 10px;
+                }
+                button:hover{
+                    background-color: bisque;
+                    color: red;
+
+                }
+            }
+
+
+        }
+        .img{
+            width: 40%;
+            /* border: 5px solid blue; */
+            img{
+                height: auto;
+                width: 700px;
+            }
+        }
+    }
+}
